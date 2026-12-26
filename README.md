@@ -3,3 +3,4 @@ jest to wtyczka do chrome jak cos :O se dodajcie do wtyczek odpalacie stronke i 
 <img width="788" height="699" alt="Wklejone 2026-12-27 o 00 07 44" src="https://github.com/user-attachments/assets/a78a0b0f-1ece-47e6-8a8a-d95ebf11e530" />
 # wnisze.pl---helper
 chyba legalne co?
+^ nie dziala na multiplayer, jak ktos tego wogole uzywa to niech se zvibecoduje zeby dzialalo pozdro
